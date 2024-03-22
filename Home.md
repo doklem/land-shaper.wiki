@@ -4,26 +4,9 @@
 
 It is structured in several stages. Each one comes with its own knobs and dials, which let you form the landscape you imagine. There are some world settings as well, which are the same for all stages:
 - [topology](https://github.com/doklem/land-shaper/wiki/Topology-Stage)
-- erosion
+- [erosion](https://github.com/doklem/land-shaper/wiki/Erosion-Stage)
 - coloring
 - final
-
-## Erosion
-- Erosion
-  - Iterations
-  - Maximum Lifetime
-  - Inertia
-  - Sediment Capacity Factor
-  - Minimum Sediment Capacity
-  - Deposit Speed
-  - Erode Speed
-  - Evaporate Speed
-  - Gravity
-  - Start Speed
-  - Start Water
-- Blur
-  - Radius
-  - Strength
 
 ## Coloring
 - Colors
