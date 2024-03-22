@@ -2,7 +2,7 @@
 
 ![LandShaper](https://github.com/doklem/land-shaper/assets/34248939/23d63bba-2a07-487b-beb3-87a5e0c9c9de)
 
-It is structured in several stages. Each one comes with its own knobs and dials, which let you form the landscape you imagine. There are some world settings as well, which are the same for all stages:
+It is structured in several stages. Each one comes with its own knobs and dials, which let you form the landscape you imagine. There are some [world settings](https://github.com/doklem/land-shaper/wiki/World-Settings) as well, which are the same for all stages:
 - [topology](https://github.com/doklem/land-shaper/wiki/Topology-Stage)
 - [erosion](https://github.com/doklem/land-shaper/wiki/Erosion-Stage)
 - coloring
@@ -21,19 +21,3 @@ It is structured in several stages. Each one comes with its own knobs and dials,
 - Bedrock
 - Gravel
 - Rubble
-
-## World
-- Sky
-  - Elevation
-  - Azimuth
-  - Turbidity
-  - Rayleigh
-  - Ambient
-  - Directional
-- Water
-  - Distortion Scale
-  - Size
-  - Speed
-  - Color
-- Debug
-  - Wire frame
