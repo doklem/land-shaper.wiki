@@ -6,6 +6,6 @@ It is structured in several stages. Each one comes with its own knobs and dials,
 1. [topology](https://github.com/doklem/land-shaper/wiki/Topology-Stage)
 2. [erosion](https://github.com/doklem/land-shaper/wiki/Erosion-Stage)
 3. [coloring](https://github.com/doklem/land-shaper/wiki/Coloring-Stage)
-4. final
+4. [final](https://github.com/doklem/land-shaper/wiki/Final-Stage)
 
 There are some [world settings](https://github.com/doklem/land-shaper/wiki/World-Settings) as well, which are the same for all stages.
