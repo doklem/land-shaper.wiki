@@ -22,10 +22,10 @@ With this value the user can set the amount of haze in the sky.
 This is the amount of the atmosphere's [light scattering](https://en.wikipedia.org/wiki/Rayleigh_scattering).
 
 ### Ambient
-This is the color of the ambient light used in the scene.
+This is the color of the [ambient light](https://threejs.org/docs/#api/en/lights/AmbientLight) used in the [scene](https://threejs.org/docs/#api/en/scenes/Scene).
 
 ### Directional
-This is the color of the directional light used in the scene.
+This is the color of the [directional light](https://threejs.org/docs/#api/en/lights/DirectionalLight) used in the [scene](https://threejs.org/docs/#api/en/scenes/Scene).
 
 ## Water
 With this settings the user can modify the values, which are related to the water. They do come from ThreeJS's [ocean shader](https://threejs.org/examples/?q=water#webgl_shaders_ocean).
