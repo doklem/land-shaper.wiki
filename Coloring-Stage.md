@@ -2,19 +2,27 @@
 
 ## Colors
 
-### Steep Starting Angle
+### Slope Angle
 
-### Steep Gradient
+### Slope Gradient
 
 ### River Start
 
 ### River Gradient
 
-### Shore Line Start Height
+### Shore Start Height
 
-### Shore Line Gradient
+### Shore Gradient
 
 ## Normal Bumps
+
+### Seed
+
+### Octaves
+
+### Amplitude
+
+### Scale
 
 ## Vegetation
 
