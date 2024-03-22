@@ -1,6 +1,6 @@
 ![LandShaper_Coloring](https://github.com/doklem/land-shaper/assets/34248939/fbe9b07f-9837-4260-b27f-0faa2881b808)
 
-At this point in the [Land Shaper](https://doklem.github.io/land-shaper/)'s terrain creation process the color palette is configured.
+The color palette is configured at this point in the [Land Shaper](https://doklem.github.io/land-shaper/)'s terrain creation process.
 
 ## Colors
 ### Slope Angle
