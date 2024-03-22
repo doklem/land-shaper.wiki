@@ -38,7 +38,7 @@ This number represents the number of octaves. With each octave an additional lay
 The general amplitude setting. Its value represents the maximum height of bumps.
 
 ### Scale
-Whit this setting the user can manipulate the scale of the bumps.
+With this setting the user can manipulate the scale of the bumps.
 
 ## Vegetation
 This settings folder let's the user configure the vegetation's [mixed color](https://github.com/doklem/land-shaper/wiki/Mixed-Color-Setting) on flat enough terrain.
