@@ -9,17 +9,3 @@ It is structured in several stages. Each one comes with its own knobs and dials,
 - final
 
 There are some [world settings](https://github.com/doklem/land-shaper/wiki/World-Settings) as well, which are the same for all stages.
-
-## Coloring
-- Colors
-  - Steep Starting Angle
-  - Steep Gradient
-  - River Start
-  - River Gradient
-  - Shore Line Start Height
-  - Shore Line Gradient
-- Normal Bumps
-- Vegetation
-- Bedrock
-- Gravel
-- Rubble
