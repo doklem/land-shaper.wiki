@@ -20,6 +20,9 @@ Higher tend to produce more realistic erosion patterns but again may overload th
 ### Inertia
 To produce realistic erosion patterns, droplets need a mass. This setting let the user set the inertia of them.
 
+### Gravity
+This value stands for the gravitational force acting on the droplets.
+
 ### Sediment Capacity Factor
 This setting tells how much sediment a droplet can carry. The actual capacity is also determined by the droplet's speed and the angle of the terrain.
 
@@ -34,9 +37,6 @@ This is the rate, at which droplets can erode sediment from the terrain.
 
 ### Evaporate Speed
 Droplets do evaporate water along their way. With this value the user can set the rate.
-
-### Gravity
-This value stands for the gravitational force acting on the droplets.
 
 ### Start Speed
 This is the speed (length of the velocity vector), which new droplets will have.
