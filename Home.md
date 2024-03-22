@@ -5,7 +5,7 @@
 It is structured in several stages. Each one comes with its own knobs and dials, which let's you form the landscape you imagine:
 - [topology](https://github.com/doklem/land-shaper/wiki/Topology-Stage)
 - [erosion](https://github.com/doklem/land-shaper/wiki/Erosion-Stage)
-- coloring
+- [coloring](https://github.com/doklem/land-shaper/wiki/Coloring-Stage)
 - final
 
 There are some [world settings](https://github.com/doklem/land-shaper/wiki/World-Settings) as well, which are the same for all stages.
