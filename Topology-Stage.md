@@ -2,7 +2,7 @@
 
 In this stage the general topology of the terrain patch is determined. Underneath [Land Shaper](https://doklem.github.io/land-shaper/) is working with [procedural noise](https://thebookofshaders.com/11/). Therefore all the settings of this stage revolve around modulating this noise.
 
-To give the user a quick feed back, changes are directly applied. Because of that the terrain has a lower resolution compared to the next stage. Like this a high enough frame rate can be guaranteed.
+To give the user a quick feed back, changes are directly applied. Because of that the terrain has a lower resolution compared to the [next stage](https://github.com/doklem/land-shaper/wiki/Erosion-Stage). Like this a high enough frame rate can be guaranteed.
 
 ### Seed
 This is the seed value for the noise. It's used at several places:
