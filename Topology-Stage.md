@@ -22,6 +22,12 @@ The Z offset is just a translation of the terrain in the Z direction.
 ### Scale
 If the terrain should be an entire mountain range or just a small patch of land, this is the setting to use.
 
+### Rotation Angle
+With this slider the use can rotate the noise in degrees.
+
+### Rotation Offset
+Here the user can set the X and Y offset of the rotation point.
+
 ### Turbulence
 With this the terrain can be distorted in the X and Y direction. The higher the value, the bigger the distortion is.
 
