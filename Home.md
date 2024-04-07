@@ -8,4 +8,4 @@ It is structured in several stages. Each one comes with its own knobs and dials,
 3. [coloring](https://github.com/doklem/land-shaper/wiki/Coloring-Stage)
 4. [final](https://github.com/doklem/land-shaper/wiki/Final-Stage)
 
-There are some [world settings](https://github.com/doklem/land-shaper/wiki/World-Settings) and [debug settings](https://github.com/doklem/land-shaper/wiki/Debug-Settings) as well, which are the same for all stages.
+There are some [file-](https://github.com/doklem/land-shaper/wiki/File-Settings), [world-](https://github.com/doklem/land-shaper/wiki/World-Settings) and [debug-settings](https://github.com/doklem/land-shaper/wiki/Debug-Settings) as well, which are the same for all stages.
