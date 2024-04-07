@@ -2,7 +2,7 @@
 
 ![LandShaper](https://github.com/doklem/land-shaper/assets/34248939/23d63bba-2a07-487b-beb3-87a5e0c9c9de)
 
-It is structured in several stages. Each one comes with its own knobs and dials, which let's you form the landscape you imagine:
+It is structured in several stages. Each one comes with its own knobs and dials, which let you form the landscape you imagine:
 1. [topology](https://github.com/doklem/land-shaper/wiki/Topology-Stage)
 2. [erosion](https://github.com/doklem/land-shaper/wiki/Erosion-Stage)
 3. [coloring](https://github.com/doklem/land-shaper/wiki/Coloring-Stage)
