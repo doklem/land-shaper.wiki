@@ -2,10 +2,33 @@
 
 At this stage the basic terrain can be further refined through erosion and blur.
 
-## Erosion
-[Land Shaper](https://doklem.github.io/land-shaper/) uses a droplet simulation for the erosion process. Therefore the settings allow to modify many aspects of the droplets.
+The difference between the original terrain and the eroded one is visualized with a color gradient:
+- white shows where the terrain's height did not change
+- blue reveals where the terrain did gain height
+- red displays height losses
 
-The user can start/stop the simulation with the according button. While the erosion is running, it is not possible to change the settings. Changing the stage will stop it as well.
+The user can start/stop the simulation with the according button. While the erosion is running, it is not possible to change the settings. Changing the stage will stop the process too.
+
+## Thermal Erosion
+[Land Shaper](https://doklem.github.io/land-shaper/) offers a thermal simulation for the erosion process.
+
+### Iterations
+With each iteration of the simulation two steps are simulated. This setting determines how many iterations are sent as a batch to the GPU. After each batch the visualized terrain gets updated.
+
+### Amplitude
+The user can determine the erosion strength with this value. Higher ones result in a faster erosion.
+
+### Slope Threshold
+This setting adjusts the minimal height difference between neighboring cells, which is required for the erosion to happen.
+
+### Border
+The X and Y value specify the border at the terrains edges, which will remain untouched by the thermal erosion.
+
+### Border Range
+With these settings the user define the fading range between the untouched border and the eroded terrain.
+
+## Droplet Erosion
+[Land Shaper](https://doklem.github.io/land-shaper/) offers a droplet simulation for the erosion process. Therefore the settings allow the modification of many aspects from the droplets.
 
 ### Iterations
 In each iteration of the simulation a fixed number of droplets are simulated. This setting determines how many iterations are sent as a batch to the GPU. After each batch the visualized terrain gets updated.
@@ -45,7 +68,7 @@ This is the speed (length of the velocity vector), which new droplets will have.
 With this setting the user can configure how much water the droplets will have, when they are created.
 
 ## Blur
-If the user wishes to smooth the terrain, [Land Shaper](https://doklem.github.io/land-shaper/) offers this simple box blur for the displacement texture.
+If the user wishes to smooth the terrain, [Land Shaper](https://doklem.github.io/land-shaper/) offers this simple [box blur](https://en.wikipedia.org/wiki/Box_blur) for the displacement texture.
 
 ### Radius
 This is the half-height and -width of the blur kernel.
